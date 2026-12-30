@@ -1,0 +1,13 @@
+/data/
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.log
+*.tmp
+.DS_Store
